@@ -1,0 +1,94 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #fdfdfd;
+    color: #333;
+}
+
+header {
+    background: #106069;
+    color: white;
+    text-align: center;
+    padding: 30px 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5rem;
+}
+
+/* SEÇÃO PRINCIPAL COM A FOTO DO TRATOR NO MILHARAL */
+.hero {
+    height: 65vh;
+    /* Link atualizado para uma foto real de trator colhendo milho */
+    background: linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.45)), 
+                url('https://images.unsplash.com/photo-1530595467537-0b5996c41f2d?auto=format&fit=crop&w=1600&q=80');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: center;
+    padding: 0 20px;
+}
+
+.hero-content h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
+}
+
+.hero-content p {
+    font-size: 1.3rem;
+    max-width: 600px;
+    margin: 0 auto;
+    text-shadow: 1px 1px 5px rgba(0,0,0,0.7);
+}
+
+/* PAINEL DE CONTAGEM */
+.producao {
+    text-align: center;
+    padding: 50px 20px;
+    background: #ffffff;
+    max-width: 600px;
+    margin: 40px auto;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+}
+
+.producao h2 {
+    color: #2e7d32;
+    margin-top: 0;
+}
+
+#contador {
+    font-size: 85px;
+    color: #ff9800;
+    margin: 15px 0;
+    font-weight: bold;
+    font-family: monospace;
+}
+
+button {
+    padding: 15px 35px;
+    background: #2e7d32;
+    color: white;
+    font-size: 1.1rem;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transform 0.2s, background 0.2s;
+    box-shadow: 0 4px 15px rgba(46, 125, 50, 0.3);
+}
+
+button:hover {
+    background: #1b5e20;
+    transform: scale(1.05);
+}
+
+button:active {
+    transform: scale(0.98);
+}
